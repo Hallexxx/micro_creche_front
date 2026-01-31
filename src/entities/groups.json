@@ -1,0 +1,49 @@
+{
+  "name": "groups",
+  "type": "object",
+  "required": [
+    "name",
+    "ageRange",
+    "capacity",
+    "color",
+    "creator",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "name": {
+      "bsonType": "string",
+      "description": "Nom du groupe"
+    },
+    "ageRange": {
+      "bsonType": "string",
+      "description": "Tranche d'âge"
+    },
+    "capacity": {
+      "bsonType": "int",
+      "description": "Capacité d'accueil"
+    },
+    "color": {
+      "bsonType": "string",
+      "description": "Couleur d'affichage"
+    },
+    "creator": {
+      "bsonType": "string",
+      "description": "ID du créateur"
+    },
+    "createdAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de création (ISO 8601)"
+    },
+    "updatedAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de dernière modification (ISO 8601)"
+    },
+    "creatorEmail": {
+      "bsonType": "string",
+      "description": "Creator user email"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "schedule_events",
+  "type": "object",
+  "required": [
+    "start",
+    "end",
+    "type",
+    "status",
+    "color",
+    "creator",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "userId": {
+      "bsonType": "string",
+      "description": "ID de l'employé (si événement employé)"
+    },
+    "childId": {
+      "bsonType": "string",
+      "description": "ID de l'enfant (si événement enfant)"
+    },
+    "start": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date et heure de début (ISO 8601)"
+    },
+    "end": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date et heure de fin (ISO 8601)"
+    },
+    "type": {
+      "bsonType": "string",
+      "enum": [
+        "shift",
+        "pause",
+        "absence",
+        "presence",
+        "half-day"
+      ],
+      "description": "Type d'événement"
+    },
+    "status": {
+      "bsonType": "string",
+      "enum": [
+        "confirmed",
+        "pending",
+        "cancelled"
+      ],
+      "description": "Statut de l'événement"
+    },
+    "location": {
+      "bsonType": "string",
+      "description": "Lieu/salle (optionnel)"
+    },
+    "notes": {
+      "bsonType": "string",
+      "description": "Notes complémentaires (optionnel)"
+    },
+    "color": {
+      "bsonType": "string",
+      "description": "Couleur d'affichage"
+    },
+    "creator": {
+      "bsonType": "string",
+      "description": "ID du créateur"
+    },
+    "createdAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de création (ISO 8601)"
+    },
+    "updatedAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de dernière modification (ISO 8601)"
+    },
+    "creatorEmail": {
+      "bsonType": "string",
+      "description": "Creator user email"
+    }
+  }
+}

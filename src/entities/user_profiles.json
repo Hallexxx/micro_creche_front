@@ -1,0 +1,48 @@
+{
+  "name": "user_profiles",
+  "type": "object",
+  "required": [
+    "userId",
+    "role",
+    "microcrecheId",
+    "createdAt",
+    "updatedAt",
+    "creator"
+  ],
+  "properties": {
+    "userId": {
+      "bsonType": "string",
+      "description": "ID de l'utilisateur Lumi (lumi.auth.user.userId)"
+    },
+    "role": {
+      "bsonType": "string",
+      "description": "Rôle de l'utilisateur dans l'application",
+      "enum": [
+        "ADMIN",
+        "EMPLOYE"
+      ]
+    },
+    "microcrecheId": {
+      "bsonType": "string",
+      "description": "ID de la micro-crèche à laquelle l'utilisateur appartient"
+    },
+    "createdAt": {
+      "bsonType": "string",
+      "description": "Date de création du profil (ISO 8601)",
+      "title": "datetime"
+    },
+    "updatedAt": {
+      "bsonType": "string",
+      "description": "Date de dernière modification (ISO 8601)",
+      "title": "datetime"
+    },
+    "creator": {
+      "bsonType": "string",
+      "description": "ID du créateur du profil"
+    },
+    "creatorEmail": {
+      "bsonType": "string",
+      "description": "Creator user email"
+    }
+  }
+}

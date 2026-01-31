@@ -1,0 +1,70 @@
+{
+  "name": "children",
+  "type": "object",
+  "required": [
+    "firstName",
+    "lastName",
+    "birthDate",
+    "groupId",
+    "guardians",
+    "creator",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "firstName": {
+      "bsonType": "string",
+      "description": "Prénom de l'enfant"
+    },
+    "lastName": {
+      "bsonType": "string",
+      "description": "Nom de famille de l'enfant"
+    },
+    "birthDate": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de naissance (ISO 8601)"
+    },
+    "groupId": {
+      "bsonType": "string",
+      "description": "ID du groupe"
+    },
+    "guardians": {
+      "bsonType": "array",
+      "description": "Liste des responsables légaux",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "allergies": {
+      "bsonType": "string",
+      "description": "Allergies connues (optionnel)"
+    },
+    "notes": {
+      "bsonType": "string",
+      "description": "Notes diverses (optionnel)"
+    },
+    "avatar": {
+      "bsonType": "string",
+      "description": "URL de l'avatar (optionnel)"
+    },
+    "creator": {
+      "bsonType": "string",
+      "description": "ID du créateur"
+    },
+    "createdAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de création (ISO 8601)"
+    },
+    "updatedAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de dernière modification (ISO 8601)"
+    },
+    "creatorEmail": {
+      "bsonType": "string",
+      "description": "Creator user email"
+    }
+  }
+}

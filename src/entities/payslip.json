@@ -1,0 +1,40 @@
+{
+  "collectionName": "payslips",
+  "fields": [
+    {
+      "name": "userId",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "month",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "year",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "fileName",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "fileUrl",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "fileSize",
+      "type": "number",
+      "required": false
+    },
+    {
+      "name": "uploadedBy",
+      "type": "string",
+      "required": true
+    }
+  ]
+}

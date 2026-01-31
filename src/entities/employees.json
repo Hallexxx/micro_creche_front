@@ -1,0 +1,93 @@
+{
+  "name": "employees",
+  "type": "object",
+  "required": [
+    "firstName",
+    "lastName",
+    "email",
+    "phone",
+    "role",
+    "position",
+    "contractType",
+    "startDate",
+    "address",
+    "microcrecheId",
+    "color",
+    "creator",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "firstName": {
+      "bsonType": "string",
+      "description": "Prénom de l'employé"
+    },
+    "lastName": {
+      "bsonType": "string",
+      "description": "Nom de famille de l'employé"
+    },
+    "email": {
+      "bsonType": "string",
+      "description": "Email professionnel"
+    },
+    "phone": {
+      "bsonType": "string",
+      "description": "Numéro de téléphone"
+    },
+    "role": {
+      "bsonType": "string",
+      "enum": [
+        "ADMIN",
+        "EMPLOYE"
+      ],
+      "description": "Rôle de l'utilisateur"
+    },
+    "position": {
+      "bsonType": "string",
+      "description": "Poste occupé"
+    },
+    "contractType": {
+      "bsonType": "string",
+      "description": "Type de contrat (CDI, CDD)"
+    },
+    "startDate": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de début du contrat (ISO 8601)"
+    },
+    "address": {
+      "bsonType": "string",
+      "description": "Adresse personnelle"
+    },
+    "microcrecheId": {
+      "bsonType": "string",
+      "description": "ID de la micro-crèche"
+    },
+    "color": {
+      "bsonType": "string",
+      "description": "Couleur d'affichage pour le planning"
+    },
+    "avatar": {
+      "bsonType": "string",
+      "description": "URL de l'avatar (optionnel)"
+    },
+    "creator": {
+      "bsonType": "string",
+      "description": "ID du créateur"
+    },
+    "createdAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de création (ISO 8601)"
+    },
+    "updatedAt": {
+      "bsonType": "string",
+      "title": "datetime",
+      "description": "Date de dernière modification (ISO 8601)"
+    },
+    "creatorEmail": {
+      "bsonType": "string",
+      "description": "Creator user email"
+    }
+  }
+}
